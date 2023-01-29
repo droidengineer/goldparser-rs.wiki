@@ -1,0 +1,4 @@
+Welcome to the goldparser-rs wiki!
+
+The goldparser-rs is an engine, parser, and generator for grammars compiled by the [GOLD Parser System](http://goldparser.org). Using an enhanced [Backus-Naur form](https://en.wikipedia.org/wiki/Backus%E2%80%93Naur_form) for context-free grammars, the goldparser-rs crate provides a [Deterministic Finite Automaton](https://en.wikipedia.org/wiki/Deterministic_finite_automaton) scanner/lexer and an [LALR](https://en.wikipedia.org/wiki/LALR_parser) syntax parser for your custom language. Reading an [Enhanced Grammar Table](http://goldparser.org/doc/egt/index.htm), the parser can provide an [Abstract Syntax Tree](https://en.wikipedia.org/wiki/Abstract_syntax_tree) or a VM-like execution environment. Using the EGT from your custom grammar and included Rust template, a complete, working parser can be generated in seconds.
+
