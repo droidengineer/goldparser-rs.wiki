@@ -1,0 +1,1 @@
+Background on how the goldparser-rs crate works.
