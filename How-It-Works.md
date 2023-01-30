@@ -1,7 +1,7 @@
 Background on how the goldparser-rs crate works.
 Much of this information is available in the [GOLD Parser System](http://goldparser.com) documentation, but as it's not been updated and I'm unsure of its continuing availability, I've included relevant portions here.
 
-## Background
+# Background
 
 One of the primary goals of the [[GOLD Parsing System](http://goldparser.org/index.htm) is to support any number of programming languages. To accomplish this, the logic used to construct parse tables is logically removed from the algorithms that do the actual parsing.
 
@@ -38,7 +38,7 @@ Typically, Backus-Naur Form is used to define the context free grammar used by t
 
 There are two distinct approaches currently used to implement parsers. Recursive Descent Parsers and LL parsers are examples of top-down parsers and LR parsers are examples of bottom-up parsers. Most parser generators, such as YACC, use one of the LR algorithm variants.
 
-## Deterministic Finite Automata
+## Lexing/Scanning: Deterministic Finite Automata
 
 One of the major components of GOLD (and many other parsing systems) is the Tokenizer. The goal of the Tokenizer (also called a scanner) is to recognize different Tokens and pass this information to the parsing algorithm.
 
