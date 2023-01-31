@@ -109,4 +109,8 @@ For more information, please refer to the following:
 
 > _http://www.goldparser.org/articles/lalr.htm_
 
+# The GOLD Parser Front-end
 
+Using a BNF-style notation, describe your language and use the GOLD Parser GUI or GOLD Parser Builder CLI to generate a compiled [Enhanced Grammar Table](http://goldparser.org/doc/egt/index.htm). If you prefer, you can use Yacc to define your language and then use [yacctogold](http://goldparser.org/doc/builder-cmd/yacctogold.htm).
+
+>The goldparser-rs repository contains a binary (`egtutil`) that uses the Rust parser engine to perform various actions on your EGT, including printing out each section, and an interactive REPL-style shell into the grammar tables.
