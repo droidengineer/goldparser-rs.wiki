@@ -9,7 +9,7 @@ When a grammar is analyzed by the [GOLD Builder](http://goldparser.org/doc/build
 
 Once the parse tables are constructed, they can be saved to a compiled [Enhanced Grammar Table](http://goldparser.org/doc/egt/index.htm) file (.egt). This file is platform and programming language independent. As a result, different implementations of the Engine can load the file and use its information.
 
->🌐 _http://goldparser.org/doc/cgt/index.htm_
+>🌐 Source: _http://goldparser.org/doc/cgt/index.htm_
 
 # Introduction
 
@@ -27,7 +27,7 @@ The actual LALR(1) and DFA algorithms are easy to implement since they rely on t
 
 The GOLD Parser Builder performs this task. Information is read from an source grammar and the the appropriate tables are computed . These tables are then saved to a file which can be, subsequently, loaded by the actual parser engine and used.
 
->🌐 _http://www.goldparser.org/articles/parser.htm_
+>🌐 Source: _http://www.goldparser.org/articles/parser.htm_
 
 # Parsers and Parsing
 The primary goal a parser is to organize a sequence of Tokens based on the rules of a formal language. As the parser accepts a sequence of Tokens, it determines, based on this information, when the grammar's respective rules are complete and verifies the syntactic correctness of the Token sequence. The end result of the process is a "derivation" which represents the Token sequence organized following the rules of the grammar.
@@ -70,7 +70,7 @@ For more information, please refer to the following:
     Benjamin/Cummings Publishing Company Inc., 2727 Sand Hill Road, Menlo Park, California 94025
 
 
-> _http://www.goldparser.org/articles/dfa.htm_
+> Source: _http://www.goldparser.org/articles/dfa.htm_
 
   
 ## Left-to-Right Derivation Parsing (LR)
@@ -107,7 +107,7 @@ For more information, please refer to the following:
     The Benjamin/Cummings Publishing Company Inc., 2727 Sand Hill Road, 
     Menlo Park, California 94025
 
-> _http://www.goldparser.org/articles/lalr.htm_
+> Source: _http://www.goldparser.org/articles/lalr.htm_
 
 # The GOLD Parser Front-end
 
